@@ -3,27 +3,46 @@
     "name": "wled-pad",
     "slug": "wled-pad",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "orientation": "default",
+    "icon": "./assets/iconG.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
+"newArchEnabled": true,
+"splash": {
+  "image": "./assets/Poweredby.png",
+  "resizeMode": "contain",
+  "backgroundColor": "#ffffff"
+},
+"plugins": [ [
+    "expo-build-properties",
+    {
+      "android": {
+        "compileSdkVersion": 33,
+        "targetSdkVersion": 33,
+        "buildToolsVersion": "33.0.2"
+      }
+    }
+  ]
+],
+"ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/iconG.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.elver27.wledpad",
+      "versionCode": 3,
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_WIFI_STATE"]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/iconG.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3a0c87a4-2109-44a5-b20a-47d155edc008"
+      }
     }
   }
 }
